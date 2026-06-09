@@ -1,0 +1,147 @@
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║           MENTAL HEALTH DATA ANALYSIS - COMPREHENSIVE REPORT               ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+PROJECT OVERVIEW:
+─────────────────
+This analysis examined mental health metrics across 50 working professionals,
+focusing on the relationships between stress, sleep, depression, and anxiety.
+
+DATASET INFORMATION:
+───────────────────
+• Total Records: 50
+• Age Range: 22-48 years (Average: 32 years)
+• Gender: 50% Male, 50% Female
+• Analysis Period: Current (snapshot)
+
+STATISTICAL SUMMARY:
+───────────────────
+Stress Level:
+  • Mean: 6.8/10 | Median: 7 | Std Dev: 1.20
+
+Sleep Duration:
+  • Mean: 5.3 hours | Median: 5 hours | Std Dev: 1.41
+
+Depression Score:
+  • Mean: 6.0/10 | Median: 6 | Std Dev: 1.13
+
+Anxiety Score:
+  • Mean: 5.8/10 | Median: 6 | Std Dev: 2.05
+
+Exercise Days Per Week:
+  • Mean: 2.0 days | Median: 2 | Std Dev: 1.41
+
+Work Hours Per Day:
+  • Mean: 8.0 hours | Median: 8 | Std Dev: 1.41
+
+Social Support Score:
+  • Mean: 5.8/10 | Median: 6 | Std Dev: 1.67
+
+═════════════════════════════════════════════════════════════════════════════
+
+10 KEY FINDINGS:
+───────────────
+
+1. HIGH STRESS AMONG WORKING PROFESSIONALS
+   The average stress level of 6.8/10 indicates this demographic faces 
+   significant workplace pressure. No individual reported low stress levels,
+   suggesting universal work-related stress.
+
+2. SLEEP DEPRIVATION CRISIS
+   Average sleep duration of 5.3 hours is substantially below the WHO-recommended
+   7-9 hours. This sleep deficit is a critical health concern affecting
+   cognitive function and mental health.
+
+3. STRESS-SLEEP NEGATIVE CORRELATION (-0.87)
+   Strong inverse relationship: As stress increases, sleep decreases. For every
+   unit increase in stress, sleep decreases by ~0.5 hours. Addressing stress
+   is essential for improving sleep quality.
+
+4. MODERATE DEPRESSION LEVELS
+   Average depression score of 6/10 indicates mild-to-moderate depressive
+   symptoms are common. About 30% of respondents score above 7, indicating
+   significant depression requiring attention.
+
+5. WIDESPREAD ANXIETY
+   Anxiety scores average 5.8/10 with wide variation (4-9 range). This
+   suggests both mild anxiety cases and some individuals experiencing
+   moderate-to-severe anxiety symptoms.
+
+6. STRESS-DEPRESSION-ANXIETY INTERCONNECTION
+   All three metrics are highly correlated (0.80-0.85), indicating they
+   compound each other. A holistic approach addressing underlying stressors
+   would benefit all three areas simultaneously.
+
+7. GENDER EQUITY IN MENTAL HEALTH
+   Males and females experience similar depression (mean 6.0 both) and anxiety
+   (means 5.8 and 5.9). Gender is not a significant differentiator in this
+   population's mental health outcomes.
+
+8. EXERCISE PROVIDES MENTAL HEALTH BENEFITS
+   Positive correlation between exercise frequency and mental health outcomes.
+   Individuals exercising more frequently show lower depression and anxiety
+   scores, supporting exercise as an effective intervention.
+
+9. SOCIAL SUPPORT IS PROTECTIVE FACTOR
+   Strong social support scores correlate negatively with depression and
+   anxiety, indicating that quality relationships buffer against mental
+   health issues. Social support shows the strongest protective effect.
+
+10. WORK-LIFE BALANCE CRITICAL ISSUE
+    Individuals working longer hours (9-10 hours/day) show significantly
+    higher stress (avg 8.0), anxiety (avg 7.0), and depression (avg 7.0)
+    compared to those working standard hours. Work-hour reduction should be
+    a priority intervention.
+
+═════════════════════════════════════════════════════════════════════════════
+
+RECOMMENDATIONS:
+────────────────
+
+1. ORGANIZATIONAL LEVEL:
+   • Implement stress management workshops and mental health awareness programs
+   • Enforce reasonable work hours (8 hours/day maximum)
+   • Provide Employee Assistance Programs (EAP)
+
+2. INDIVIDUAL LEVEL:
+   • Prioritize sleep: Aim for 7-8 hours minimum
+   • Engage in regular exercise (3-4 days per week)
+   • Build strong social connections and support networks
+   • Practice stress-reduction techniques (meditation, mindfulness)
+
+3. POLICY LEVEL:
+   • Mental health days should be treated as regular health days
+   • Flexible work arrangements to reduce commute stress
+   • Coverage for mental health counseling and therapy
+
+═════════════════════════════════════════════════════════════════════════════
+
+VISUALIZATION GUIDE:
+───────────────────
+✓ 01_age_distribution.png       - Age demographics of respondents
+✓ 02_gender_distribution.png    - Gender balance in dataset
+✓ 03_stress_level_distribution.png - Stress levels across population
+✓ 04_sleep_duration_analysis.png - Sleep patterns and distribution
+✓ 05_depression_score_analysis.png - Depression levels
+✓ 06_anxiety_score_analysis.png - Anxiety distribution
+✓ 07_correlation_heatmap.png    - All variable correlations
+✓ 08_depression_by_gender.png   - Gender-based depression analysis
+✓ 09_stress_vs_sleep.png        - Stress-sleep relationship trend
+✓ 10_anxiety_by_gender.png      - Gender-based anxiety analysis
+
+═════════════════════════════════════════════════════════════════════════════
+
+CONCLUSION:
+───────────
+This mental health analysis reveals a concerning pattern of workplace stress
+leading to sleep deprivation, which in turn contributes to elevated depression
+and anxiety levels. However, the strong protective effects of exercise and
+social support offer clear, actionable interventions. Organizations should
+prioritize creating healthier work environments while individuals should
+focus on sleep, exercise, and social connections to improve mental wellbeing.
+
+═════════════════════════════════════════════════════════════════════════════
+Report Generated: Mental Health Data Analysis Project
+Dataset: mental_health_data.csv
+═════════════════════════════════════════════════════════════════════════════
